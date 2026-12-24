@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-23T23:45:27.514Z",
- "source": "airtable",
- "exported_at": "2026-12-23T20:36:30+00:00",
+ "generated_at": "2026-12-24T02:26:34.239Z",
+ "source": "nocodb",
+ "exported_at": "2026-12-24T02:22:01+00:00",
  "counts": {
-  "publications": 26,
-  "presentations": 75,
-  "themes": 8,
-  "people": 15,
+  "publications": 29,
+  "presentations": 49,
+  "themes": 13,
+  "people": 18,
   "institutions": 8,
-  "events": 64,
-  "software": 21,
-  "outreach": 24,
-  "news": 48,
+  "events": 67,
+  "software": 27,
+  "outreach": 26,
+  "news": 55,
   "resources": 29
  }
 }
